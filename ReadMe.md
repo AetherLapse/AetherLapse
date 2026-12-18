@@ -6,7 +6,7 @@
 
 ![Vinayak Raj — Full Stack Developer](https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=2600&pause=900&color=84CC16&center=true&vCenter=true&width=720&lines=Vinayak+Raj;Full+Stack+Developer+%7C+Software+Engineer;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript;Building+web+apps+%26+AI+automation)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinayak-raj-dev/) [![SeekIT Cloud](https://img.shields.io/badge/SeekIT_Cloud-seekit.cloud-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://seekit.cloud) [![X](https://img.shields.io/badge/X-@vinayak__rajx-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/vinayak_rajx) ![Profile views](https://komarev.com/ghpvc/?username=AetherLapse&label=Profile%20views&color=84cc16&style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinayak-raj-dev/) [![SeekIT Cloud](https://img.shields.io/badge/SeekIT_Cloud-seekitcloud.in-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://seekitcloud.in) [![X](https://img.shields.io/badge/X-@vinayak__rajx-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/vinayak_rajx) ![Profile views](https://komarev.com/ghpvc/?username=AetherLapse&label=Profile%20views&color=84cc16&style=for-the-badge)
 
 **Open to Full Stack Developer / Software Engineer roles · Remote / Hybrid**
 
@@ -18,7 +18,7 @@
 
 I build production web applications and AI-powered automation with
 **React, Next.js, Node.js, and TypeScript**, deployed on **AWS**.
-Founder @ [SeekIT Cloud](https://seekit.cloud) · BCA, Mangalayatan University (2027) · Greater Delhi Area, India.
+Founder @ [SeekIT Cloud](https://seekitcloud.in) · BCA, Mangalayatan University (2027) · Greater Delhi Area, India.
 
 ### Tech Stack
 
@@ -47,7 +47,7 @@ Founder @ [SeekIT Cloud](https://seekit.cloud) · BCA, Mangalayatan University (
 | Project | What it is | Stack |
 |---|---|---|
 | [**2nyt Venue Intelligence**](https://github.com/AetherLapse/2nyt-venue-intelligence) | Multi-tenant venue intelligence platform — authentication, device fingerprinting, cross-device session management, tenant isolation | TypeScript · React (Vite) · Node.js · PostgreSQL (Supabase) |
-| [**SeekIT Cloud**](https://seekit.cloud) | Full-stack web apps & AI automation | React · Next.js · Node.js · TypeScript · AWS |
+| [**SeekIT Cloud**](https://seekitcloud.in) | Full-stack web apps & AI automation | React · Next.js · Node.js · TypeScript · AWS |
 | [**Resume Analyzer**](https://github.com/AetherLapse/resume-analyzer-v1) | AI-powered resume analyzer | TypeScript · AI |
 | [**Arnav Portfolio**](https://github.com/AetherLapse/arnav-portfolio) | Portfolio site with a custom uptime/downtime switch | Web |
 
