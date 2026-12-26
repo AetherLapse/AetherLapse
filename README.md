@@ -14,8 +14,8 @@ I'm **Vinayak Raj**, a full-stack developer from India and founder of **SeekIT C
 
 <img src="assets/h-projects.svg" width="100%" alt="Projects">
 
-<p align="center"><img src="assets/siz.svg" width="49%" alt="Siz"> <img src="assets/venue.svg" width="49%" alt="VenueIQ">
-<img src="assets/bridge.svg" width="49%" alt="AndroidBridge"> <img src="assets/hermes.svg" width="49%" alt="Hermes"></p>
+<p align="center"><a href="https://github.com/AetherLapse/Siz-Agent"><img src="assets/siz.svg" width="49%" alt="Siz"></a> <a href="https://github.com/AetherLapse/VenueIQ"><img src="assets/venue.svg" width="49%" alt="VenueIQ"></a>
+<a href="https://github.com/AetherLapse/AgentBridge"><img src="assets/bridge.svg" width="49%" alt="AgentBridge"></a> <a href="https://github.com/AetherLapse/resume-analyzer-v1"><img src="assets/resume.svg" width="49%" alt="Resume Analyzer"></a></p>
 
 <img src="assets/h-stack.svg" width="100%" alt="Stack">
 
